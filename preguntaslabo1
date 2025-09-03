@@ -1,0 +1,10 @@
+¿Cuál es el punto más débil de PGP?
+R//El manejo de las claves privadas y publicas de manera manual es donde se producen las fallas de seguridad.
+
+
+¿Cuándo es conveniente utilizar solamente cifrado simétrico?
+R// Cuando uno busca velocidad y eficiencia al momento de cifrar y cuando existe un canal seguro para compartir la clave secreta entre las partes involucradas.
+
+
+¿En qué consiste el ciclo de vida del desarrollo de software seguro (etapa por etapa)?
+R// Integra la seguyridad en todas las fases del desarrollo de software tradicional: planificación, diseño, implementación, verificación y mantenimiento.
